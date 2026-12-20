@@ -1,0 +1,13 @@
+{
+  "name": "declaude-matrix",
+  "displayName": "Declaude Matrix",
+  "description": "Anthropic Claude terracotta-colored Matrix dark UI theme where every rain drop spells 'declaude' in English, paired with a bold DECLAUDE hero wordmark and warm editorial syntax highlighting.",
+  "logo": "assets/logo.svg",
+  "version": "1.2.0",
+  "author": {
+    "name": "Jaegun Lee",
+    "url": "https://github.com/2JAE22"
+  },
+  "homepage": "https://github.com/2JAE22/declaude-matrix",
+  "repository": "https://github.com/2JAE22/declaude-matrix"
+}

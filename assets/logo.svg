@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#d97757" stop-opacity="0.34"/>
+      <stop offset="68%" stop-color="#291a14" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#110e0c" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="glyph" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8f2"/>
+      <stop offset="55%" stop-color="#f5bda4"/>
+      <stop offset="100%" stop-color="#d97757"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="url(#bgGlow)" stroke="#d97757" stroke-opacity="0.70" stroke-width="4"/>
+
+  <g font-family="'JetBrains Mono','D2Coding','Fira Code',monospace" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="62" y="68" fill="#a6543a" fill-opacity="0.56">d</text>
+    <text x="62" y="88" fill="#d97757" fill-opacity="0.76">e</text>
+    <text x="62" y="108" fill="#f0a382" fill-opacity="0.88">c</text>
+    <text x="62" y="128" fill="#ffebdc" fill-opacity="0.96">l</text>
+    <text x="194" y="128" fill="#a6543a" fill-opacity="0.56">a</text>
+    <text x="194" y="148" fill="#d97757" fill-opacity="0.76">u</text>
+    <text x="194" y="168" fill="#f0a382" fill-opacity="0.88">d</text>
+    <text x="194" y="188" fill="#ffebdc" fill-opacity="0.96">e</text>
+  </g>
+
+  <text x="128" y="148" font-family="'JetBrains Mono','D2Coding','Fira Code',monospace" font-size="104" font-weight="800"
+        text-anchor="middle" fill="url(#glyph)">D</text>
+  <text x="129" y="194" font-family="'JetBrains Mono','D2Coding','Fira Code',monospace" font-size="22" font-weight="800"
+        letter-spacing="2" text-anchor="middle" fill="#f0a382">declaude</text>
+</svg>
